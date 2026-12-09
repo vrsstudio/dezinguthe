@@ -2,8 +2,8 @@
 
 {
 "badge": "Первый месяц бесплатно",
- "company_name": "fin5",
-    "company_full": "fin5",
+ "company_name": "Генбанк",
+    "company_full": "Генбанк",
 "percent": "от 0,01% в день",
     "time": "до 15 минут",
 "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/genbankruu.png",   
@@ -13,8 +13,8 @@
 {
 
 "badge": "Быстрое решение",
- "company_name": "Max.Credit",
-    "company_full": "Max.Credit",
+ "company_name": "Ренессанс",
+    "company_full": "Ренессанс",
 "percent": "от 0,01% в день",
     "time": "до 10 минут",
 "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/renessans.png",   
@@ -24,8 +24,8 @@
  {
 
 "badge": "Хорошие условия",
- "company_name": "Юкки",
-    "company_full": "Юкки",
+ "company_name": "Т-Банк",
+    "company_full": "Т-Банк",
 "percent": "от 0,01% в день",
     "time": "до 10 минут",
 "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/tbank.png",   
@@ -34,8 +34,8 @@
 },
  {
     "badge": "Оформление 5 минут",
- "company_name": "До зарплаты",
-    "company_full": "До зарплаты",
+ "company_name": "Альфа-Банк",
+    "company_full": "Альфа-Банк",
 "percent": "от 0,01% в день",
     "time": "до 15 минут",
   "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/AlfBank.png",
