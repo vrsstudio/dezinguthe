@@ -1,0 +1,47 @@
+[
+
+{
+"badge": "Первый месяц бесплатно",
+ "company_name": "fin5",
+    "company_full": "fin5",
+"percent": "от 0,01% в день",
+    "time": "до 15 минут",
+"logo": "https://raw.githubusercontent.com/vrsstudio/img/main/genbankruu.png",   
+"loan_amount": "до 6 500 000 руб",
+ "url": "https://www.genbank.ru/chastnym-litsam/credit_for_clients/kredity-dlya-chastnykh-lits-/dostupnyy/#product-opening"
+},
+{
+
+"badge": "Быстрое решение",
+ "company_name": "Max.Credit",
+    "company_full": "Max.Credit",
+"percent": "от 0,01% в день",
+    "time": "до 10 минут",
+"logo": "https://raw.githubusercontent.com/vrsstudio/img/main/renessans.png",   
+"loan_amount": "до 5 000 000 руб",
+ "url": "https://anketa.rencredit.ru/app/credit/site/?utm_referrer=https%3a%2f%2frencredit.ru%2f#anketa"
+},
+ {
+
+"badge": "Хорошие условия",
+ "company_name": "Юкки",
+    "company_full": "Юкки",
+"percent": "от 0,01% в день",
+    "time": "до 10 минут",
+"logo": "https://raw.githubusercontent.com/vrsstudio/img/main/tbank.png",   
+"loan_amount": "до 5 000 000 руб",
+ "url": "https://www.tbank.ru/loans/cash-loan/"
+},
+ {
+    "badge": "Оформление 5 минут",
+ "company_name": "До зарплаты",
+    "company_full": "До зарплаты",
+"percent": "от 0,01% в день",
+    "time": "до 15 минут",
+  "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/AlfBank.png",
+           "loan_amount": "до 4 000 000 руб",
+         "url": "https://alfabank.ru/get-money/credit/credit-cash/short/#form"
+    }
+
+
+]
