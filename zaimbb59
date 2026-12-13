@@ -6,9 +6,9 @@
     "company_full": "Генбанк",
 "percent": "от 0,01% в день",
     "time": "до 15 минут",
-"logo": "https://raw.githubusercontent.com/vrsstudio/img/main/genbankruu.png",   
+"logo": "https://raw.githubusercontent.com/vrsstudio/img/main/otp-bank327.png",   
 "loan_amount": "до 6 500 000 руб",
- "url": "https://www.genbank.ru/chastnym-litsam/credit_for_clients/kredity-dlya-chastnykh-lits-/dostupnyy/#product-opening"
+ "url": "https://www.otpbank.ru/retail/credits/cash/"
 },
 {
 
@@ -28,9 +28,9 @@
     "company_full": "Т-Банк",
 "percent": "от 0,01% в день",
     "time": "до 10 минут",
-"logo": "https://raw.githubusercontent.com/vrsstudio/img/main/tbank.png",   
+"logo": "https://raw.githubusercontent.com/vrsstudio/img/main/renessans.png",   
 "loan_amount": "до 5 000 000 руб",
- "url": "https://www.tbank.ru/loans/cash-loan/"
+ "url": "https://rencredit.ru/loans/main/"
 },
  {
     "badge": "Оформление 5 минут",
@@ -38,9 +38,9 @@
     "company_full": "Альфа-Банк",
 "percent": "от 0,01% в день",
     "time": "до 15 минут",
-  "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/AlfBank.png",
+  "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/raifazen.png",
            "loan_amount": "до 4 000 000 руб",
-         "url": "https://alfabank.ru/get-money/credit/credit-cash/short/#form"
+         "url": "https://www.raiffeisen.ru/retail/cards/debit/mir/"
     }
 
 
